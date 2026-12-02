@@ -18,4 +18,4 @@ Visit the live project page and interactive 64-game **VGPS-Player** virtual play
 - **1,291** reputation-free structured game documents (*Describer*)
 - **22,601** two-layer real player profiles & **139,632** community reviews
 - **PlayerBench**: **VGPS-Player** achieves the top overall score of **41.3**, surpassing GPT-6.1-Sol (39.4)
-- **Human Evaluation**: **76.2%** overall win rate against GPT-6.1-Sol across 185 blind pairwise judgments (*p* = 4.8 × 10<sup>−13</sup>)
+- **Human Evaluation**: **76.2%** overall preference win rate against GPT-6.1-Sol

@@ -1071,7 +1071,7 @@
       <div class="exp-block">
         <h3 data-i18n="expHumanTitle">Human Evaluation (VGPS-Player vs. GPT-6.1-Sol)</h3>
         <p data-i18n="expHumanP">
-          To test whether automated alignment translates into human-perceived review quality when sentiment polarity ties, we conduct a blind pairwise preference study across <b>50 length-matched held-out test cases</b> evaluated by <b>9 experienced gamers</b> (&gt;1,000 hours cumulative playtime, <b>185 total judgments</b>). Each annotator receives the structured game document, target player profile, ground-truth rating, and two anonymized reviews from <b>VGPS-Player</b> and <b>GPT-6.1-Sol</b>.
+          To test whether automated alignment translates into human-perceived review quality when sentiment polarity ties, we conduct a blind pairwise preference study across <b>50 length-matched held-out test cases</b> evaluated by <b>9 experienced gamers</b> (&gt;1,000 hours cumulative playtime). Each annotator receives the structured game document, target player profile, ground-truth rating, and two anonymized reviews from <b>VGPS-Player</b> and <b>GPT-6.1-Sol</b>.
         </p>
         <div class="tbl-wrap">
           <table class="acad-tbl">
@@ -1079,34 +1079,34 @@
               <tr class="col-row">
                 <th data-i18n="thHumanDim">Evaluation Dimension</th>
                 <th class="th-rat">VGPS-Player ↑</th>
-                <th data-i18n="thHumanSplit">Pairwise Win Split (185 Judgments)</th>
+                <th data-i18n="thHumanSplit">Pairwise Win Split</th>
                 <th>GPT-6.1-Sol</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td data-i18n="hdAnc">Content Anchoring</td>
-                <td class="td-rat"><b>70.3%</b><span class="sub-num">(130)</span></td>
+                <td class="td-rat"><b>70.3%</b></td>
                 <td><div class="winbar-wrap"><div class="winbar-vgps" style="width:70.3%"></div><div class="winbar-mid"></div></div></td>
-                <td>29.7%<span class="sub-num">(55)</span></td>
+                <td>29.7%</td>
               </tr>
               <tr>
                 <td data-i18n="hdPer">Persona Faithfulness</td>
-                <td class="td-rat"><b>71.4%</b><span class="sub-num">(132)</span></td>
+                <td class="td-rat"><b>71.4%</b></td>
                 <td><div class="winbar-wrap"><div class="winbar-vgps" style="width:71.4%"></div><div class="winbar-mid"></div></div></td>
-                <td>28.6%<span class="sub-num">(53)</span></td>
+                <td>28.6%</td>
               </tr>
               <tr>
                 <td data-i18n="hdExp">Experiential Authenticity</td>
-                <td class="td-rat"><b>75.1%</b><span class="sub-num">(139)</span></td>
+                <td class="td-rat"><b>75.1%</b></td>
                 <td><div class="winbar-wrap"><div class="winbar-vgps" style="width:75.1%"></div><div class="winbar-mid"></div></div></td>
-                <td>24.9%<span class="sub-num">(46)</span></td>
+                <td>24.9%</td>
               </tr>
               <tr class="ours-row">
                 <td data-i18n="hdAll">Overall Match</td>
-                <td><b>76.2%</b><span class="sub-num">(141)</span></td>
+                <td><b>76.2%</b></td>
                 <td><div class="winbar-wrap"><div class="winbar-vgps" style="width:76.2%"></div><div class="winbar-mid"></div></div></td>
-                <td>23.8%<span class="sub-num">(44)</span></td>
+                <td>23.8%</td>
               </tr>
             </tbody>
           </table>
@@ -1114,9 +1114,6 @@
         <div class="human-legend">
           <span><i class="hl-dot vgps"></i>VGPS-Player (Ours)</span>
           <span><i class="hl-dot gpt"></i>GPT-6.1-Sol</span>
-        </div>
-        <div class="metric-sentence" data-i18n="expHumanNote">
-          Exact two-sided binomial tests against a 50% null reach <strong><i>p</i> &lt; 0.001</strong> on every criterion (overall <strong><i>p</i> = 4.8 &times; 10<sup>&minus;13</sup></strong>). Written justifications show that GPT-6.1-Sol frequently references the input document or adopts a detached checklist tone, whereas <strong>VGPS-Player</strong> writes in a natural gamer voice anchored in specific mechanics and the target player's taste.
         </div>
       </div>
     </section>
@@ -1274,11 +1271,10 @@ const I18N = {
     capBhPie: "Figure 5(a)：测试集 2,417 条评论对应玩家的 BrainHex 主导原型分布。",
     capBhFocus: "Figure 5(b)：六类玩家在各维度的关注率偏移对比（灰条为真实玩家，蓝条为 VGPS-Player 预测）。",
     expHumanTitle: "真人盲评偏好实验（VGPS-Player vs. GPT-6.1-Sol）",
-    expHumanP: "为检验在自动情感极性持平时，模型生成的评测是否能转化为真实玩家认可的阅读体验，我们在控制评论长度后选取 <b>50 组测试样本</b>，招募 <b>9 位累计游戏时长超 1,000 小时的资深玩家</b>开展双盲成对偏好评估（共 <b>185 份有效评判</b>）。每组均提供结构化游戏文档、目标玩家画像、真实评分以及匿名化后的 <b>VGPS-Player</b> 与 <b>GPT-6.1-Sol</b> 评论，从内容锚定、画像忠实度、体验真实感与综合匹配度四个维度给出选择及书面理由。",
-    thHumanDim: "评估维度", thHumanSplit: "双盲胜率对比（共 185 次评判）",
+    expHumanP: "为检验在自动情感极性持平时，模型生成的评测是否能转化为真实玩家认可的阅读体验，我们在控制评论长度后选取 <b>50 组测试样本</b>，招募 <b>9 位累计游戏时长超 1,000 小时的资深玩家</b>开展双盲成对偏好评估。每组均提供结构化游戏文档、目标玩家画像、真实评分以及匿名化后的 <b>VGPS-Player</b> 与 <b>GPT-6.1-Sol</b> 评论，从内容锚定、画像忠实度、体验真实感与综合匹配度四个维度进行选择。",
+    thHumanDim: "评估维度", thHumanSplit: "双盲胜率对比",
     hdAnc: "内容锚定（Content Anchoring）", hdPer: "画像忠实度（Persona Faithfulness）",
     hdExp: "体验真实感（Experiential Authenticity）", hdAll: "综合匹配度（Overall Match）",
-    expHumanNote: "全部四个维度上的双侧精确二项检验均达到 <strong><i>p</i> &lt; 0.001</strong>（综合匹配度 <strong><i>p</i> = 4.8 &times; 10<sup>&minus;13</sup></strong>）。评委书面理由表明：GPT-6.1-Sol 常出现提及输入文档或抽离式清单口吻的 AI 腔，而 <strong>VGPS-Player</strong> 能够以自然真实的玩家口吻紧扣具体机制与目标口味给出评价。",
     hCite: "引用（BibTeX）", copyBib: "复制 BibTeX", copiedBib: "已复制 ✓",
     footerNote: "页面内全部 64 款热门单机名作的 384 条虚拟玩家评测均由 VGPS-Player (27B) 真实生成并经文档无幻觉校验。",
     dims: { overall_tendency: "总体倾向", mechanics: "机制系统", pacing: "节奏时间", difficulty: "难度公平", narrative: "叙事沉浸", design_craft: "设计诚意" },
@@ -1323,11 +1319,10 @@ const I18N = {
     capBhPie: "Figure 5(a): Dominant BrainHex archetype shares across the 2,417 PlayerBench test reviews.",
     capBhFocus: "Figure 5(b): Aspect mention-rate shifts across six archetypes (gray: real reviews; blue: VGPS-Player).",
     expHumanTitle: "Human Evaluation (VGPS-Player vs. GPT-6.1-Sol)",
-    expHumanP: "To examine whether automated alignment translates into human-perceived review quality when sentiment polarity ties, we conduct a blind pairwise preference study across <b>50 length-matched held-out test cases</b> evaluated by <b>9 experienced gamers</b> (&gt;1,000 hours cumulative playtime, <b>185 total judgments</b>). Each annotator receives the structured game document, target player profile, ground-truth rating, and two anonymized reviews from <b>VGPS-Player</b> and <b>GPT-6.1-Sol</b>.",
-    thHumanDim: "Evaluation Dimension", thHumanSplit: "Pairwise Win Split (185 Judgments)",
+    expHumanP: "To examine whether automated alignment translates into human-perceived review quality when sentiment polarity ties, we conduct a blind pairwise preference study across <b>50 length-matched held-out test cases</b> evaluated by <b>9 experienced gamers</b> (&gt;1,000 hours cumulative playtime). Each annotator receives the structured game document, target player profile, ground-truth rating, and two anonymized reviews from <b>VGPS-Player</b> and <b>GPT-6.1-Sol</b>.",
+    thHumanDim: "Evaluation Dimension", thHumanSplit: "Pairwise Win Split",
     hdAnc: "Content Anchoring", hdPer: "Persona Faithfulness",
     hdExp: "Experiential Authenticity", hdAll: "Overall Match",
-    expHumanNote: "Exact two-sided binomial tests against a 50% null reach <strong><i>p</i> &lt; 0.001</strong> on every criterion (overall <strong><i>p</i> = 4.8 &times; 10<sup>&minus;13</sup></strong>). Written justifications show that GPT-6.1-Sol frequently references the input document or adopts a detached checklist tone, whereas <strong>VGPS-Player</strong> writes in a natural gamer voice anchored in specific mechanics and the target player's taste.",
     hCite: "Citation", copyBib: "Copy BibTeX", copiedBib: "Copied ✓",
     footerNote: "All 384 virtual player reviews across the 64 featured single-player titles are genuinely generated by VGPS-Player (27B) and audited for zero hallucination.",
     dims: { overall_tendency: "Overall", mechanics: "Mechanics", pacing: "Pacing", difficulty: "Difficulty", narrative: "Narrative", design_craft: "Design Craft" },
@@ -1337,7 +1332,7 @@ const I18N = {
   }
 };
 
-const HTML_I18N_KEYS = new Set(["ovLead", "ovP2", "dataMetric", "capMethod", "fwP1", "fwP2", "exp1P", "exp2P", "expHumanP", "expHumanNote"]);
+const HTML_I18N_KEYS = new Set(["ovLead", "ovP2", "dataMetric", "capMethod", "fwP1", "fwP2", "exp1P", "exp2P", "expHumanP"]);
 
 let state = {
   lang: "en",
